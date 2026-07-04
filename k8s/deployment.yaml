@@ -1,0 +1,43 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: ai-incident-deployment
+
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: ai-incident
+
+  template:
+    metadata:
+      labels:
+        app: ai-incident
+
+    spec:
+      containers:
+      - name: ai-incident-container
+
+        image: ai-incident-response:latest
+        imagePullPolicy: Never
+
+        ports:
+        - containerPort: 8000
+
+        env:
+        - name: GOOGLE_API_KEY
+          valueFrom:
+            secretKeyRef:
+              name: ai-secrets
+              key: GOOGLE_API_KEY
+              optional: true
+
+        resources:
+          requests:
+            memory: "256Mi"
+            cpu: "250m"
+          limits:
+            memory: "512Mi"
+            cpu: "500m"

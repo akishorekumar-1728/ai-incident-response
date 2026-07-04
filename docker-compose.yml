@@ -1,0 +1,44 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+
+    container_name: ai-backend
+
+    ports:
+      - "8000:8000"
+
+    env_file:
+      - .env
+
+    environment:
+      - KUBECONFIG=/root/.kube/config
+
+    volumes:
+      - C:/Users/kisho/.kube:/root/.kube
+      - C:/Users/kisho/.minikube:/root/.minikube
+
+    restart: unless-stopped
+
+  prometheus:
+    image: prom/prometheus
+    container_name: prometheus
+
+    ports:
+      - "9090:9090"
+
+    volumes:
+      - ./monitoring/prometheus-3.13.0.windows-amd64/prometheus-3.13.0.windows-amd64/prometheus.yml:/etc/prometheus/prometheus.yml
+
+    restart: unless-stopped
+
+  grafana:
+    image: grafana/grafana
+
+    container_name: grafana
+
+    ports:
+      - "3001:3000"
+
+    restart: unless-stopped

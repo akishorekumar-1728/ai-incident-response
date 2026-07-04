@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual Environment
+venv/
+.env/
+.venv/
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# SQLite
+*.db
+*.sqlite3
+
+# Reports
+reports/*.txt
+reports/*.log
+
+# Python cache
+.pytest_cache/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# Terraform
+.terraform/
+
+# Node
+node_modules/
+
+# Build
+dist/
+build/
+
+# Secrets
+*.pem
+*.crt
+*.key
+
+# Minikube Config
+.kube/
+.minikube/
+
+# Environment
+.env
+
+# Runtime Reports
+reports/
+
+# Python Cache
+__pycache__/
+
+# Virtual Environment
+venv/
+
+# VS Code
+.vscode/
+
+# Database
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Monitoring binaries
+monitoring/grafana/bin/
+monitoring/grafana/data/
+monitoring/prometheus-3.13.0.windows-amd64/
+monitoring/prometheus/
+*.exe

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Incident Response Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <header class="header">
+
+        <div>
+
+            <h1>🚀 AI Incident Response Dashboard</h1>
+
+            <p>
+                AI Powered Kubernetes Monitoring & Incident Analysis
+            </p>
+
+            <div class="tech-stack">
+
+                <span>🐳 Docker</span>
+
+                <span>☸ Kubernetes</span>
+
+                <span>📊 Prometheus</span>
+
+                <span>📈 Grafana</span>
+
+                <span>🤖 Gemini AI</span>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- Cards -->
+
+    <section class="cards">
+
+        <div class="card blue">
+
+            <i class="fa-solid fa-triangle-exclamation icon"></i>
+
+            <h3>Total Incidents</h3>
+
+            <h1 id="total">0</h1>
+
+        </div>
+
+        <div class="card red">
+
+            <i class="fa-solid fa-skull-crossbones icon"></i>
+
+            <h3>Critical Incidents</h3>
+
+            <h1 id="critical">0</h1>
+
+        </div>
+
+        <div class="card green">
+
+            <i class="fa-solid fa-heart-circle-check icon"></i>
+
+            <h3>Healthy Pods</h3>
+
+            <h1 id="healthy">0</h1>
+
+        </div>
+
+        <div class="card orange">
+
+            <i class="fa-solid fa-gauge-high icon"></i>
+
+            <h3>AI Response</h3>
+
+            <h1>Live</h1>
+
+        </div>
+
+    </section>
+
+    <!-- Button -->
+
+    <div class="button-area">
+
+        <button onclick="analyze()">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            Analyze Kubernetes Cluster
+
+        </button>
+
+    </div>
+
+    <!-- Incident Table -->
+
+    <section class="table-box">
+
+        <div class="section-title">
+
+            <h2>📋 Incident Summary</h2>
+
+        </div>
+
+        <table id="table">
+
+            <thead>
+
+                <tr>
+                    <th>Pod</th>
+                    <th>Status</th>
+                    <th>Severity</th>
+                    <th>CPU</th>
+                    <th>Memory</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+    <!-- AI Analysis -->
+
+    <section class="analysis-box">
+
+        <div class="section-title">
+
+            <h2>🤖 AI Root Cause Analysis</h2>
+
+        </div>
+
+        <pre id="analysis">
+
+Click "Analyze Kubernetes Cluster" to start AI analysis.
+        <p id="lastscan"></p>
+        </pre>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+
+            AI Incident Response Platform |
+
+            FastAPI • Kubernetes • Docker • Prometheus • Grafana • Gemini AI
+
+        </p>
+
+        <p>
+
+            © 2026 | Developed for DevOps & Cloud Engineering
+
+        </p>
+
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
